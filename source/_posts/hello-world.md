@@ -18,6 +18,24 @@ tags: [随笔]
 - **项目展示**：自己做的小项目
 - **生活随笔**：日常思考和感悟
 
+## 图片示例
+
+### 绝对路径引用
+
+下面的图片使用**绝对路径（Absolute URL）**引用，指向外部的网络图片资源：
+
+![绝对路径示例](https://fastly.picsum.photos/id/994/400/300.jpg?hmac=bIDhHQLHEOw76D9OHYvjvxsdOLwFgfV5mnhrKGXa9Tk)
+
+> 引用方式：`![](http://xxx.com/1.png)`
+
+### 相对路径引用
+
+下面的图片使用**相对路径（Relative Path）**引用，指向项目本地的图片文件：
+
+![相对路径示例](../image/1.png)
+
+> 引用方式：`![](../image/1.png)`
+
 ---
 
 感谢你的访问，欢迎常来逛逛 😊
